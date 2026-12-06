@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+.streamlit/secrets.toml
+data/uploads/
+data/results/
+*.xls
+*.xlsx
+!data/模拟数据.xlsx
